@@ -1,0 +1,46 @@
+.news-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    margin-bottom: 120px;
+}
+
+.news-item {
+    text-decoration: none;
+    background-image: url(../img/ritm\ for\ love.jpg);
+    background-size: cover;
+    border-radius: 10px;
+    padding: 30px 35px;
+    text-align: left;
+
+    width: 30%;
+    height: 258px;
+    margin: 12px;
+}
+
+.news-date {
+    display: inline-block;
+
+    padding: 6px 12px;
+    background-color: #018ABE;
+    border-radius: 5px;
+
+    color: white;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 135%;
+
+    margin-bottom: 131px;
+}
+
+.news-item h2 {
+    color: white;
+    font-weight: 700;
+    font-size: 21px;
+    line-height: 140%;
+}
+
+.news-item:hover {
+    opacity: 0.7;
+}

@@ -1,0 +1,31 @@
+.date-new {
+    margin-bottom: 45px;
+}
+
+.newsFormat-inner {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.newsFormat-inner div {
+    margin-right: 134px;
+}
+
+.newsFormat-inner div h2 {
+    color: white;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 140%;
+
+    margin-bottom: 30px;
+}
+
+.newsFormat-inner div p {
+    color: white;
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 140%;
+
+    width: 526px;
+}

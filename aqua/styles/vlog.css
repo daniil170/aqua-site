@@ -1,0 +1,55 @@
+.blog-item-text .blog-date {
+    margin-bottom: 30px;
+}
+
+.blog-item {
+    display: flex;
+    padding: 50px 60px;
+    border: 2px #018ABE solid;
+    border-radius: 20px;
+    
+    margin-bottom: 45px;
+}
+
+.blog-item img {
+    width: 50%;
+    margin-right: 50px;
+    border-radius: 10px;
+}
+
+.blog-item-text h2 {
+    font-weight: 700;
+    color: white;
+    font-size: 24px;
+    line-height: 140%;
+
+    margin-bottom: 20px;
+}
+
+.blog-item-text p {
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 140%;
+    color: white;
+
+    margin-bottom: 40px;
+}
+
+.blog-item-text a {
+    background-color:#018ABE;
+    border-radius: 5px;
+    padding: 10px 20px;
+
+    color: white;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 135%;
+    text-decoration: none;
+
+    transition: 0.2s;
+}
+
+.blog-item-text a:hover {
+    font-size: 18px;
+    opacity: 0.7;
+}
